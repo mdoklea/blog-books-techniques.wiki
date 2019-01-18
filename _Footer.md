@@ -1,1 +1,0 @@
-Written by [Doklea Meci](https://www.linkedin.com/in/doklea-meci-a896ba55/)
