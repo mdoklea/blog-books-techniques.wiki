@@ -106,22 +106,32 @@ This section focuses on a series of mnemonics, a simple guideline to help the re
 **Chapter 5:  FIRST Properties of Good Tests**
 First, how important is to write unit tests:
 
-**[F]**ast - A test should take few milliseconds at least to execute.
-**[I]**solated - Run one test at any time, in any order. Unit tests don't depend on other unit tests.
+**[F]** ast - A test should take few milliseconds at least to execute.
 
-**[R]**epeatable - Return the same results each time you run them.
-**[S]**elf-validating -Unit tests aren't tests, unless they assert that things went as expected.
-**[T]**imely - Make unit test on time, don't skip or procrastinate.
+**[I]** solated - Run one test at any time, in any order. Unit tests don't depend on other unit tests.
+
+**[R]** epeatable - Return the same results each time you run them.
+
+**[S]** elf-validating -Unit tests aren't tests, unless they assert that things went as expected.
+
+**[T]** imely - Make unit test on time, don't skip or procrastinate.
+
 
 **Chapter 6:  What to Test: The  Right-BICEP**
-The Right-BICEP provides hints to ask the right questions about what to test:
+The **Right-BICEP ** provides hints to ask the right questions about what to test:
 
 Right - Write a test about the happy expected behavior.
-[B]oundary Conditions - Write one test for every boundary condition.
-[I]nverse Relationships - Call the methods in different order and check if you got the expected behavior.
-[C]ross Checking - Look & check different parts of code/methods to verify the expected values.
-[E]rror Conditions - Whenever there is a happy path, there is an unhappy path. Write tests that force errors to occur. Possible error scenarios could be ( running out of memory, sending email fails, network availability, etc)
-[P]erformance -  Run performance tests separately and enough times from fast unit tests. Use tools for unit-level performance measurement.
+
+**[B]** oundary Conditions - Write one test for every boundary condition.
+
+**[I]** nverse Relationships - Call the methods in different order and check if you got the expected behavior.
+
+**[C]** ross Checking - Look & check different parts of code/methods to verify the expected values.
+
+**[E]** rror Conditions - Whenever there is a happy path, there is an unhappy path. Write tests that force errors to 
+occur. Possible error scenarios could be ( running out of memory, sending email fails, network availability, etc)
+
+**[P]** erformance -  Run performance tests separately and enough times from fast unit tests. Use tools for unit-level performance measurement.
 
 **Chapter 7: Boundary Conditions: The CORRECT Way**
 
