@@ -76,8 +76,8 @@ Give consistent & meaningful names to your tests which would test behavior and N
 
 Here are some hints to tell stories with your names and code:
 
-doingSomeOperationThaGeneratesSomeResult
-someResultOccursUnderSomeCondition
+`doingSomeOperationThaGeneratesSomeResult`
+`someResultOccursUnderSomeCondition`
 
 
 Examples of the ATM domain:
@@ -86,10 +86,10 @@ Examples of the ATM domain:
 
 
 
-Another way is to test with the given-when-then naming known as BDD (Behavior Driven Development).
+Another way is to test with the `given-when-then` naming known as BDD (Behavior Driven Development).
 
-givenSomeContextWhenDoingSomeBehaviorThenSomeResultOccurs - if this seems too long for you, then try the next one.
-whenDoingSomeBehaviorThenSomeResultOccurs
+`givenSomeContextWhenDoingSomeBehaviorThenSomeResultOccurs` - if this seems too long for you, then try the next one.
+`whenDoingSomeBehaviorThenSomeResultOccurs`
 
 
 ## Part 2: Mastering Manic Mnemonics
@@ -104,6 +104,7 @@ Convoluted tests that jump through numerous setup hoops.
 This section focuses on a series of mnemonics, a simple guideline to help the reader build  right & correct unit tests.
 
 **Chapter 5:  FIRST Properties of Good Tests**
+
 First, how important is to write unit tests:
 
 **[F]** ast - A test should take few milliseconds at least to execute.
@@ -118,6 +119,7 @@ First, how important is to write unit tests:
 
 
 **Chapter 6:  What to Test: The  Right-BICEP**
+
 The **Right-BICEP ** provides hints to ask the right questions about what to test:
 
 Right - Write a test about the happy expected behavior.
