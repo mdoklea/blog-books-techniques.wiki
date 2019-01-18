@@ -62,12 +62,11 @@ The next step is to get comfortable how they work.
 
 **Chapter 4:  Organizing Your Tests**
 
-Follow with a (AAA) scenario -test case- for better structure of JUnit's tests with the Hamcrest approach:
+Follow with a (AAA) _scenario -test case-_ for better structure of JUnit's tests with the Hamcrest approach:
 
-Arrange - First, we need to set up the state in order to do anything in the test.
-Act -On-Execute the code we are trying to verify.
-
-Assert - Compares the actual result with the expected value.
+_Arrange_ - First, we need to set up the state in order to do anything in the test.
+_Act -On-Execute_ the code we are trying to verify.
+_Assert_ - Compares the actual result with the expected value.
 
 
 
@@ -107,12 +106,12 @@ This section focuses on a series of mnemonics, a simple guideline to help the re
 **Chapter 5:  FIRST Properties of Good Tests**
 First, how important is to write unit tests:
 
-[F]ast - A test should take few milliseconds at least to execute.
-[I]solated - Run one test at any time, in any order. Unit tests don't depend on other unit tests.
+**[F]**ast - A test should take few milliseconds at least to execute.
+**[I]**solated - Run one test at any time, in any order. Unit tests don't depend on other unit tests.
 
-[R]epeatable - Return the same results each time you run them.
-[S]elf-validating -Unit tests aren't tests, unless they assert that things went as expected.
-[T]imely - Make unit test on time, don't skip or procrastinate.
+**[R]**epeatable - Return the same results each time you run them.
+**[S]**elf-validating -Unit tests aren't tests, unless they assert that things went as expected.
+**[T]**imely - Make unit test on time, don't skip or procrastinate.
 
 **Chapter 6:  What to Test: The  Right-BICEP**
 The Right-BICEP provides hints to ask the right questions about what to test:
