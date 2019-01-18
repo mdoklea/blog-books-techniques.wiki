@@ -105,7 +105,7 @@ This section focuses on a series of mnemonics, a simple guideline to help the re
 
 **Chapter 5:  FIRST Properties of Good Tests**
 
-First, how important is to write unit tests:
+**First**, how important is to write unit tests:
 
 **[F]** ast - A test should take few milliseconds at least to execute.
 
@@ -120,9 +120,9 @@ First, how important is to write unit tests:
 
 **Chapter 6:  What to Test: The  Right-BICEP**
 
-The **Right-BICEP ** provides hints to ask the right questions about what to test:
+The **Right-BICEP** provides hints to ask the right questions about what to test:
 
-Right - Write a test about the happy expected behavior.
+**Right** - Write a test about the happy expected behavior.
 
 **[B]** oundary Conditions - Write one test for every boundary condition.
 
