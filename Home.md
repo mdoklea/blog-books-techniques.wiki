@@ -1,1 +1,1 @@
-* [Pragmatic Unit Testing in Java 8 with JUnit](https://github.com/mdoklea/books/wiki/Pragmatic-Unit-Testing) was written by Jeff Langr with Andy Hunt and Dave Thomas.
+* [Pragmatic Unit Testing in Java 8 with JUnit](https://github.com/mdoklea/books/wiki/Pragmatic-Unit-Testing), by Jeff Langr with Andy Hunt and Dave Thomas.
