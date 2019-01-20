@@ -277,3 +277,8 @@ In one way or another, after digging through this book, you are definitely surpr
 He initiates paradigms on where exactly to prioritize assumptions and how to structure test cases, which are enough to introduce you to the unit-testing field and improve the quality of your software. His guidelines and intuitions help you a lot when trying to design clean, maintainable code - "Übersichtlich" in German.
 
 As any other book, is not perfect, and there are still incomplete parts on topics such as TDD, integration tests and test coverage, which are not covered in depth. Yet, this is a very good incentive to explore more about the topics uncovered and a drive for us to continually improve our unit‑testing skills.
+
+***
+_Parts IV was created by Tim Benke after book club presentation in Comline where we share the same interest about books._
+***
+
