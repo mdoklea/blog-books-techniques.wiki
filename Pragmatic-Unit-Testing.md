@@ -279,6 +279,6 @@ He initiates paradigms on where exactly to prioritize assumptions and how to str
 As any other book, is not perfect, and there are still incomplete parts on topics such as TDD, integration tests and test coverage, which are not covered in depth. Yet, this is a very good incentive to explore more about the topics uncovered and a drive for us to continually improve our unit‑testing skills.
 
 ***
-_Parts IV was created by Tim Benke after book club presentation in Comline where we share the same interest about books._
+_Parts IV was summarized by Tim Benke after book club presentation in [Comline](https://www.comlineag.de/) where we share the same interest about books._
 ***
 
