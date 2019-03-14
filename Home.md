@@ -10,3 +10,9 @@
 * Event Storming
 
 # Self Development
+
+* The Decision Book
+* How To Win Friends And Influence People
+* Outliers
+* Think And Grow Rich
+* The Power Of Now
