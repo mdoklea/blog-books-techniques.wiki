@@ -6,6 +6,8 @@
 * [WIP: Clean Code](https://github.com/mdoklea/books/wiki/Clean-Code)
 * Effective Java
 
+# POC
+
 # Techniques
 
 * Event Storming
